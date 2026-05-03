@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Endfield.Net.Environment.Tests/Endfield.Net.Environment.Tests.csproj" />
+  <Project Path="Endfield.Net.Environment/Endfield.Net.Environment.csproj" />
+</Solution>
